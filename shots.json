@@ -1,0 +1,81 @@
+{
+ "duration_s": 65.735,
+ "flash": [
+  118,
+  122
+ ],
+ "fps": 30,
+ "note": "1 hook fallen, 2 rising Yarra, 3 eleven cm, 4 ten blocks, 5 buckle, 6 luckily/unluckily, 7 bolts plate, 8 fall, 9 bowed quiet, 10 ruler, 11 stored force, 12 commission, 13 reopened cars golden, 14 memorial golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 118
+  },
+  {
+   "id": 2,
+   "a": 118,
+   "b": 250
+  },
+  {
+   "id": 3,
+   "a": 250,
+   "b": 395
+  },
+  {
+   "id": 4,
+   "a": 395,
+   "b": 533
+  },
+  {
+   "id": 5,
+   "a": 533,
+   "b": 673
+  },
+  {
+   "id": 6,
+   "a": 673,
+   "b": 831
+  },
+  {
+   "id": 7,
+   "a": 831,
+   "b": 972
+  },
+  {
+   "id": 8,
+   "a": 972,
+   "b": 1101
+  },
+  {
+   "id": 9,
+   "a": 1101,
+   "b": 1272
+  },
+  {
+   "id": 10,
+   "a": 1272,
+   "b": 1396
+  },
+  {
+   "id": 11,
+   "a": 1396,
+   "b": 1520
+  },
+  {
+   "id": 12,
+   "a": 1520,
+   "b": 1687
+  },
+  {
+   "id": 13,
+   "a": 1687,
+   "b": 1830
+  },
+  {
+   "id": 14,
+   "a": 1830,
+   "b": 1972
+  }
+ ]
+}

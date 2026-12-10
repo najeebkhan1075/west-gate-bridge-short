@@ -1,0 +1,126 @@
+{
+ "full_duration": 65.735292,
+ "sentence_sum_raw": 70.033498,
+ "scale": 0.9386264270278204,
+ "sentences": [
+  {
+   "sentence": "In nineteen seventy, Melbourne's new bridge fell before a single car crossed it.",
+   "start": 0.0,
+   "end": 3.937,
+   "duration": 3.937,
+   "words": 13
+  },
+  {
+   "sentence": "The West Gate Bridge was rising over the Yarra River, linking the city to its western suburbs.",
+   "start": 3.937,
+   "end": 8.319,
+   "duration": 4.382,
+   "words": 17
+  },
+  {
+   "sentence": "Two steel half-spans met high above the water, but one side sat eleven centimetres higher.",
+   "start": 8.319,
+   "end": 13.174,
+   "duration": 4.855,
+   "words": 15
+  },
+  {
+   "sentence": "To level them, workers placed ten concrete blocks, each weighing eight tonnes, on the higher side.",
+   "start": 13.174,
+   "end": 17.779,
+   "duration": 4.605,
+   "words": 16
+  },
+  {
+   "sentence": "The extra weight made the steel buckle.",
+   "start": 17.779,
+   "end": 19.852,
+   "duration": 2.074,
+   "words": 7
+  },
+  {
+   "sentence": "That bulge warned the structure was overstressed.",
+   "start": 19.852,
+   "end": 22.427,
+   "duration": 2.574,
+   "words": 7
+  },
+  {
+   "sentence": "Luckily, engineers had a plan to straighten it.",
+   "start": 22.427,
+   "end": 24.695,
+   "duration": 2.268,
+   "words": 8
+  },
+  {
+   "sentence": "Unluckily, it meant loosening bolts in the buckled plate.",
+   "start": 24.695,
+   "end": 27.715,
+   "duration": 3.019,
+   "words": 9
+  },
+  {
+   "sentence": "On the fifteenth of October, at eleven fifty in the morning, bolts were removed from the splice.",
+   "start": 27.715,
+   "end": 32.403,
+   "duration": 4.688,
+   "words": 17
+  },
+  {
+   "sentence": "Then the span snapped back, and two thousand tonnes fell fifty metres to the ground and water.",
+   "start": 32.403,
+   "end": 36.701,
+   "duration": 4.299,
+   "words": 17
+  },
+  {
+   "sentence": "Thirty-five workers were killed, and eighteen were injured.",
+   "start": 36.701,
+   "end": 39.804,
+   "duration": 3.103,
+   "words": 8
+  },
+  {
+   "sentence": "It remains Australia's worst industrial disaster.",
+   "start": 39.804,
+   "end": 42.406,
+   "duration": 2.602,
+   "words": 6
+  },
+  {
+   "sentence": "Think of pressing down a bent ruler, then suddenly releasing the screws holding it flat.",
+   "start": 42.406,
+   "end": 46.538,
+   "duration": 4.132,
+   "words": 15
+  },
+  {
+   "sentence": "The stored force must go somewhere, and a bridge near its limit can tear itself apart.",
+   "start": 46.538,
+   "end": 50.67,
+   "duration": 4.132,
+   "words": 16
+  },
+  {
+   "sentence": "A Royal Commission blamed flawed design, an unusual construction method, poor communication, and inadequate supervision.",
+   "start": 50.67,
+   "end": 56.248,
+   "duration": 5.578,
+   "words": 15
+  },
+  {
+   "sentence": "The bridge was redesigned, work resumed in nineteen seventy-two, and it opened in nineteen seventy-eight.",
+   "start": 56.248,
+   "end": 60.992,
+   "duration": 4.744,
+   "words": 15
+  },
+  {
+   "sentence": "Cars cross every day now, but a memorial below remembers the thirty-five men who never came home.",
+   "start": 60.992,
+   "end": 65.735,
+   "duration": 4.744,
+   "words": 17
+  }
+ ]
+}

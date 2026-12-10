@@ -1,0 +1,1092 @@
+[
+ {
+  "word": "In",
+  "start": 0.0,
+  "end": 0.128
+ },
+ {
+  "word": "nineteen",
+  "start": 0.168,
+  "end": 0.552
+ },
+ {
+  "word": "seventy,",
+  "start": 0.592,
+  "end": 0.976
+ },
+ {
+  "word": "Melbourne's",
+  "start": 1.016,
+  "end": 1.528
+ },
+ {
+  "word": "new",
+  "start": 1.568,
+  "end": 1.739
+ },
+ {
+  "word": "bridge",
+  "start": 1.779,
+  "end": 2.078
+ },
+ {
+  "word": "fell",
+  "start": 2.118,
+  "end": 2.331
+ },
+ {
+  "word": "before",
+  "start": 2.371,
+  "end": 2.67
+ },
+ {
+  "word": "a",
+  "start": 2.71,
+  "end": 2.795
+ },
+ {
+  "word": "single",
+  "start": 2.835,
+  "end": 3.134
+ },
+ {
+  "word": "car",
+  "start": 3.174,
+  "end": 3.345
+ },
+ {
+  "word": "crossed",
+  "start": 3.385,
+  "end": 3.726
+ },
+ {
+  "word": "it.",
+  "start": 3.766,
+  "end": 3.937
+ },
+ {
+  "word": "The",
+  "start": 3.937,
+  "end": 4.095
+ },
+ {
+  "word": "West",
+  "start": 4.135,
+  "end": 4.332
+ },
+ {
+  "word": "Gate",
+  "start": 4.372,
+  "end": 4.569
+ },
+ {
+  "word": "Bridge",
+  "start": 4.609,
+  "end": 4.884
+ },
+ {
+  "word": "was",
+  "start": 4.924,
+  "end": 5.082
+ },
+ {
+  "word": "rising",
+  "start": 5.122,
+  "end": 5.398
+ },
+ {
+  "word": "over",
+  "start": 5.438,
+  "end": 5.635
+ },
+ {
+  "word": "the",
+  "start": 5.675,
+  "end": 5.832
+ },
+ {
+  "word": "Yarra",
+  "start": 5.872,
+  "end": 6.108
+ },
+ {
+  "word": "River,",
+  "start": 6.148,
+  "end": 6.424
+ },
+ {
+  "word": "linking",
+  "start": 6.464,
+  "end": 6.779
+ },
+ {
+  "word": "the",
+  "start": 6.819,
+  "end": 6.977
+ },
+ {
+  "word": "city",
+  "start": 7.017,
+  "end": 7.214
+ },
+ {
+  "word": "to",
+  "start": 7.254,
+  "end": 7.372
+ },
+ {
+  "word": "its",
+  "start": 7.412,
+  "end": 7.57
+ },
+ {
+  "word": "western",
+  "start": 7.61,
+  "end": 7.925
+ },
+ {
+  "word": "suburbs.",
+  "start": 7.965,
+  "end": 8.319
+ },
+ {
+  "word": "Two",
+  "start": 8.319,
+  "end": 8.508
+ },
+ {
+  "word": "steel",
+  "start": 8.548,
+  "end": 8.831
+ },
+ {
+  "word": "half-spans",
+  "start": 8.871,
+  "end": 9.39
+ },
+ {
+  "word": "met",
+  "start": 9.43,
+  "end": 9.619
+ },
+ {
+  "word": "high",
+  "start": 9.659,
+  "end": 9.895
+ },
+ {
+  "word": "above",
+  "start": 9.935,
+  "end": 10.218
+ },
+ {
+  "word": "the",
+  "start": 10.258,
+  "end": 10.447
+ },
+ {
+  "word": "water,",
+  "start": 10.487,
+  "end": 10.817
+ },
+ {
+  "word": "but",
+  "start": 10.857,
+  "end": 11.046
+ },
+ {
+  "word": "one",
+  "start": 11.086,
+  "end": 11.275
+ },
+ {
+  "word": "side",
+  "start": 11.315,
+  "end": 11.551
+ },
+ {
+  "word": "sat",
+  "start": 11.591,
+  "end": 11.78
+ },
+ {
+  "word": "eleven",
+  "start": 11.82,
+  "end": 12.15
+ },
+ {
+  "word": "centimetres",
+  "start": 12.19,
+  "end": 12.757
+ },
+ {
+  "word": "higher.",
+  "start": 12.797,
+  "end": 13.174
+ },
+ {
+  "word": "To",
+  "start": 13.174,
+  "end": 13.295
+ },
+ {
+  "word": "level",
+  "start": 13.335,
+  "end": 13.578
+ },
+ {
+  "word": "them,",
+  "start": 13.618,
+  "end": 13.861
+ },
+ {
+  "word": "workers",
+  "start": 13.901,
+  "end": 14.224
+ },
+ {
+  "word": "placed",
+  "start": 14.264,
+  "end": 14.548
+ },
+ {
+  "word": "ten",
+  "start": 14.588,
+  "end": 14.749
+ },
+ {
+  "word": "concrete",
+  "start": 14.789,
+  "end": 15.153
+ },
+ {
+  "word": "blocks,",
+  "start": 15.193,
+  "end": 15.517
+ },
+ {
+  "word": "each",
+  "start": 15.557,
+  "end": 15.759
+ },
+ {
+  "word": "weighing",
+  "start": 15.799,
+  "end": 16.163
+ },
+ {
+  "word": "eight",
+  "start": 16.203,
+  "end": 16.446
+ },
+ {
+  "word": "tonnes,",
+  "start": 16.486,
+  "end": 16.81
+ },
+ {
+  "word": "on",
+  "start": 16.85,
+  "end": 16.971
+ },
+ {
+  "word": "the",
+  "start": 17.011,
+  "end": 17.173
+ },
+ {
+  "word": "higher",
+  "start": 17.213,
+  "end": 17.496
+ },
+ {
+  "word": "side.",
+  "start": 17.536,
+  "end": 17.779
+ },
+ {
+  "word": "The",
+  "start": 17.779,
+  "end": 17.962
+ },
+ {
+  "word": "extra",
+  "start": 18.002,
+  "end": 18.277
+ },
+ {
+  "word": "weight",
+  "start": 18.317,
+  "end": 18.638
+ },
+ {
+  "word": "made",
+  "start": 18.678,
+  "end": 18.907
+ },
+ {
+  "word": "the",
+  "start": 18.947,
+  "end": 19.131
+ },
+ {
+  "word": "steel",
+  "start": 19.171,
+  "end": 19.446
+ },
+ {
+  "word": "buckle.",
+  "start": 19.486,
+  "end": 19.852
+ },
+ {
+  "word": "That",
+  "start": 19.852,
+  "end": 20.086
+ },
+ {
+  "word": "bulge",
+  "start": 20.126,
+  "end": 20.406
+ },
+ {
+  "word": "warned",
+  "start": 20.446,
+  "end": 20.773
+ },
+ {
+  "word": "the",
+  "start": 20.813,
+  "end": 21.0
+ },
+ {
+  "word": "structure",
+  "start": 21.04,
+  "end": 21.506
+ },
+ {
+  "word": "was",
+  "start": 21.546,
+  "end": 21.733
+ },
+ {
+  "word": "overstressed.",
+  "start": 21.773,
+  "end": 22.427
+ },
+ {
+  "word": "Luckily,",
+  "start": 22.427,
+  "end": 22.8
+ },
+ {
+  "word": "engineers",
+  "start": 22.84,
+  "end": 23.254
+ },
+ {
+  "word": "had",
+  "start": 23.294,
+  "end": 23.46
+ },
+ {
+  "word": "a",
+  "start": 23.5,
+  "end": 23.583
+ },
+ {
+  "word": "plan",
+  "start": 23.623,
+  "end": 23.83
+ },
+ {
+  "word": "to",
+  "start": 23.87,
+  "end": 23.994
+ },
+ {
+  "word": "straighten",
+  "start": 24.034,
+  "end": 24.49
+ },
+ {
+  "word": "it.",
+  "start": 24.53,
+  "end": 24.695
+ },
+ {
+  "word": "Unluckily,",
+  "start": 24.695,
+  "end": 25.207
+ },
+ {
+  "word": "it",
+  "start": 25.247,
+  "end": 25.387
+ },
+ {
+  "word": "meant",
+  "start": 25.427,
+  "end": 25.706
+ },
+ {
+  "word": "loosening",
+  "start": 25.746,
+  "end": 26.212
+ },
+ {
+  "word": "bolts",
+  "start": 26.252,
+  "end": 26.531
+ },
+ {
+  "word": "in",
+  "start": 26.571,
+  "end": 26.71
+ },
+ {
+  "word": "the",
+  "start": 26.75,
+  "end": 26.937
+ },
+ {
+  "word": "buckled",
+  "start": 26.977,
+  "end": 27.349
+ },
+ {
+  "word": "plate.",
+  "start": 27.389,
+  "end": 27.715
+ },
+ {
+  "word": "On",
+  "start": 27.715,
+  "end": 27.84
+ },
+ {
+  "word": "the",
+  "start": 27.88,
+  "end": 28.047
+ },
+ {
+  "word": "fifteenth",
+  "start": 28.087,
+  "end": 28.504
+ },
+ {
+  "word": "of",
+  "start": 28.544,
+  "end": 28.669
+ },
+ {
+  "word": "October,",
+  "start": 28.709,
+  "end": 29.085
+ },
+ {
+  "word": "at",
+  "start": 29.125,
+  "end": 29.25
+ },
+ {
+  "word": "eleven",
+  "start": 29.29,
+  "end": 29.582
+ },
+ {
+  "word": "fifty",
+  "start": 29.622,
+  "end": 29.873
+ },
+ {
+  "word": "in",
+  "start": 29.913,
+  "end": 30.038
+ },
+ {
+  "word": "the",
+  "start": 30.078,
+  "end": 30.245
+ },
+ {
+  "word": "morning,",
+  "start": 30.285,
+  "end": 30.66
+ },
+ {
+  "word": "bolts",
+  "start": 30.7,
+  "end": 30.951
+ },
+ {
+  "word": "were",
+  "start": 30.991,
+  "end": 31.199
+ },
+ {
+  "word": "removed",
+  "start": 31.239,
+  "end": 31.573
+ },
+ {
+  "word": "from",
+  "start": 31.613,
+  "end": 31.822
+ },
+ {
+  "word": "the",
+  "start": 31.862,
+  "end": 32.029
+ },
+ {
+  "word": "splice.",
+  "start": 32.069,
+  "end": 32.403
+ },
+ {
+  "word": "Then",
+  "start": 32.403,
+  "end": 32.595
+ },
+ {
+  "word": "the",
+  "start": 32.635,
+  "end": 32.789
+ },
+ {
+  "word": "span",
+  "start": 32.829,
+  "end": 33.022
+ },
+ {
+  "word": "snapped",
+  "start": 33.062,
+  "end": 33.37
+ },
+ {
+  "word": "back,",
+  "start": 33.41,
+  "end": 33.641
+ },
+ {
+  "word": "and",
+  "start": 33.681,
+  "end": 33.835
+ },
+ {
+  "word": "two",
+  "start": 33.875,
+  "end": 34.029
+ },
+ {
+  "word": "thousand",
+  "start": 34.069,
+  "end": 34.416
+ },
+ {
+  "word": "tonnes",
+  "start": 34.456,
+  "end": 34.725
+ },
+ {
+  "word": "fell",
+  "start": 34.765,
+  "end": 34.958
+ },
+ {
+  "word": "fifty",
+  "start": 34.998,
+  "end": 35.229
+ },
+ {
+  "word": "metres",
+  "start": 35.269,
+  "end": 35.539
+ },
+ {
+  "word": "to",
+  "start": 35.579,
+  "end": 35.694
+ },
+ {
+  "word": "the",
+  "start": 35.734,
+  "end": 35.888
+ },
+ {
+  "word": "ground",
+  "start": 35.928,
+  "end": 36.198
+ },
+ {
+  "word": "and",
+  "start": 36.238,
+  "end": 36.392
+ },
+ {
+  "word": "water.",
+  "start": 36.432,
+  "end": 36.701
+ },
+ {
+  "word": "Thirty-five",
+  "start": 36.701,
+  "end": 37.266
+ },
+ {
+  "word": "workers",
+  "start": 37.306,
+  "end": 37.682
+ },
+ {
+  "word": "were",
+  "start": 37.722,
+  "end": 37.958
+ },
+ {
+  "word": "killed,",
+  "start": 37.998,
+  "end": 38.374
+ },
+ {
+  "word": "and",
+  "start": 38.414,
+  "end": 38.602
+ },
+ {
+  "word": "eighteen",
+  "start": 38.642,
+  "end": 39.066
+ },
+ {
+  "word": "were",
+  "start": 39.106,
+  "end": 39.341
+ },
+ {
+  "word": "injured.",
+  "start": 39.381,
+  "end": 39.804
+ },
+ {
+  "word": "It",
+  "start": 39.804,
+  "end": 39.948
+ },
+ {
+  "word": "remains",
+  "start": 39.988,
+  "end": 40.373
+ },
+ {
+  "word": "Australia's",
+  "start": 40.413,
+  "end": 40.989
+ },
+ {
+  "word": "worst",
+  "start": 41.029,
+  "end": 41.317
+ },
+ {
+  "word": "industrial",
+  "start": 41.357,
+  "end": 41.886
+ },
+ {
+  "word": "disaster.",
+  "start": 41.926,
+  "end": 42.406
+ },
+ {
+  "word": "Think",
+  "start": 42.406,
+  "end": 42.647
+ },
+ {
+  "word": "of",
+  "start": 42.687,
+  "end": 42.808
+ },
+ {
+  "word": "pressing",
+  "start": 42.848,
+  "end": 43.209
+ },
+ {
+  "word": "down",
+  "start": 43.249,
+  "end": 43.449
+ },
+ {
+  "word": "a",
+  "start": 43.489,
+  "end": 43.57
+ },
+ {
+  "word": "bent",
+  "start": 43.61,
+  "end": 43.81
+ },
+ {
+  "word": "ruler,",
+  "start": 43.85,
+  "end": 44.131
+ },
+ {
+  "word": "then",
+  "start": 44.171,
+  "end": 44.372
+ },
+ {
+  "word": "suddenly",
+  "start": 44.412,
+  "end": 44.773
+ },
+ {
+  "word": "releasing",
+  "start": 44.813,
+  "end": 45.214
+ },
+ {
+  "word": "the",
+  "start": 45.254,
+  "end": 45.415
+ },
+ {
+  "word": "screws",
+  "start": 45.455,
+  "end": 45.736
+ },
+ {
+  "word": "holding",
+  "start": 45.776,
+  "end": 46.097
+ },
+ {
+  "word": "it",
+  "start": 46.137,
+  "end": 46.257
+ },
+ {
+  "word": "flat.",
+  "start": 46.297,
+  "end": 46.538
+ },
+ {
+  "word": "The",
+  "start": 46.538,
+  "end": 46.701
+ },
+ {
+  "word": "stored",
+  "start": 46.741,
+  "end": 47.025
+ },
+ {
+  "word": "force",
+  "start": 47.065,
+  "end": 47.308
+ },
+ {
+  "word": "must",
+  "start": 47.348,
+  "end": 47.551
+ },
+ {
+  "word": "go",
+  "start": 47.591,
+  "end": 47.713
+ },
+ {
+  "word": "somewhere,",
+  "start": 47.753,
+  "end": 48.2
+ },
+ {
+  "word": "and",
+  "start": 48.24,
+  "end": 48.402
+ },
+ {
+  "word": "a",
+  "start": 48.442,
+  "end": 48.523
+ },
+ {
+  "word": "bridge",
+  "start": 48.563,
+  "end": 48.847
+ },
+ {
+  "word": "near",
+  "start": 48.887,
+  "end": 49.09
+ },
+ {
+  "word": "its",
+  "start": 49.13,
+  "end": 49.293
+ },
+ {
+  "word": "limit",
+  "start": 49.333,
+  "end": 49.576
+ },
+ {
+  "word": "can",
+  "start": 49.616,
+  "end": 49.779
+ },
+ {
+  "word": "tear",
+  "start": 49.819,
+  "end": 50.022
+ },
+ {
+  "word": "itself",
+  "start": 50.062,
+  "end": 50.346
+ },
+ {
+  "word": "apart.",
+  "start": 50.386,
+  "end": 50.67
+ },
+ {
+  "word": "A",
+  "start": 50.67,
+  "end": 50.753
+ },
+ {
+  "word": "Royal",
+  "start": 50.793,
+  "end": 51.042
+ },
+ {
+  "word": "Commission",
+  "start": 51.082,
+  "end": 51.538
+ },
+ {
+  "word": "blamed",
+  "start": 51.578,
+  "end": 51.868
+ },
+ {
+  "word": "flawed",
+  "start": 51.908,
+  "end": 52.199
+ },
+ {
+  "word": "design,",
+  "start": 52.239,
+  "end": 52.57
+ },
+ {
+  "word": "an",
+  "start": 52.61,
+  "end": 52.735
+ },
+ {
+  "word": "unusual",
+  "start": 52.775,
+  "end": 53.106
+ },
+ {
+  "word": "construction",
+  "start": 53.146,
+  "end": 53.686
+ },
+ {
+  "word": "method,",
+  "start": 53.726,
+  "end": 54.057
+ },
+ {
+  "word": "poor",
+  "start": 54.097,
+  "end": 54.305
+ },
+ {
+  "word": "communication,",
+  "start": 54.345,
+  "end": 54.967
+ },
+ {
+  "word": "and",
+  "start": 55.007,
+  "end": 55.173
+ },
+ {
+  "word": "inadequate",
+  "start": 55.213,
+  "end": 55.669
+ },
+ {
+  "word": "supervision.",
+  "start": 55.709,
+  "end": 56.248
+ },
+ {
+  "word": "The",
+  "start": 56.248,
+  "end": 56.406
+ },
+ {
+  "word": "bridge",
+  "start": 56.446,
+  "end": 56.722
+ },
+ {
+  "word": "was",
+  "start": 56.762,
+  "end": 56.92
+ },
+ {
+  "word": "redesigned,",
+  "start": 56.96,
+  "end": 57.434
+ },
+ {
+  "word": "work",
+  "start": 57.474,
+  "end": 57.671
+ },
+ {
+  "word": "resumed",
+  "start": 57.711,
+  "end": 58.027
+ },
+ {
+  "word": "in",
+  "start": 58.067,
+  "end": 58.185
+ },
+ {
+  "word": "nineteen",
+  "start": 58.225,
+  "end": 58.58
+ },
+ {
+  "word": "seventy-two,",
+  "start": 58.62,
+  "end": 59.133
+ },
+ {
+  "word": "and",
+  "start": 59.173,
+  "end": 59.331
+ },
+ {
+  "word": "it",
+  "start": 59.371,
+  "end": 59.49
+ },
+ {
+  "word": "opened",
+  "start": 59.53,
+  "end": 59.806
+ },
+ {
+  "word": "in",
+  "start": 59.846,
+  "end": 59.964
+ },
+ {
+  "word": "nineteen",
+  "start": 60.004,
+  "end": 60.36
+ },
+ {
+  "word": "seventy-eight.",
+  "start": 60.4,
+  "end": 60.992
+ },
+ {
+  "word": "Cars",
+  "start": 60.992,
+  "end": 61.201
+ },
+ {
+  "word": "cross",
+  "start": 61.241,
+  "end": 61.492
+ },
+ {
+  "word": "every",
+  "start": 61.532,
+  "end": 61.783
+ },
+ {
+  "word": "day",
+  "start": 61.823,
+  "end": 61.991
+ },
+ {
+  "word": "now,",
+  "start": 62.031,
+  "end": 62.24
+ },
+ {
+  "word": "but",
+  "start": 62.28,
+  "end": 62.448
+ },
+ {
+  "word": "a",
+  "start": 62.488,
+  "end": 62.572
+ },
+ {
+  "word": "memorial",
+  "start": 62.612,
+  "end": 62.988
+ },
+ {
+  "word": "below",
+  "start": 63.028,
+  "end": 63.28
+ },
+ {
+  "word": "remembers",
+  "start": 63.32,
+  "end": 63.738
+ },
+ {
+  "word": "the",
+  "start": 63.778,
+  "end": 63.946
+ },
+ {
+  "word": "thirty-five",
+  "start": 63.986,
+  "end": 64.488
+ },
+ {
+  "word": "men",
+  "start": 64.528,
+  "end": 64.696
+ },
+ {
+  "word": "who",
+  "start": 64.736,
+  "end": 64.903
+ },
+ {
+  "word": "never",
+  "start": 64.943,
+  "end": 65.195
+ },
+ {
+  "word": "came",
+  "start": 65.235,
+  "end": 65.444
+ },
+ {
+  "word": "home.",
+  "start": 65.484,
+  "end": 65.735
+ }
+]
